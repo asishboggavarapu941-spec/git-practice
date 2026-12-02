@@ -1,9 +1,12 @@
 #include <stdio.h>
 
 int main() {
-    printf("Hello Git!\n");
-    printf("I am learing git and github!!\n");
-    printf("i have learned git push!\n");
+    int a = 10;
+    int b = 5;
+
+    printf("Addition: %d\n", a + b);
+    printf("Subtraction: %d\n", a - b);
+    printf("Multiplication: %d\n", a * b);
+
     return 0;
 }
-//this is file is connected to git hub via SSH

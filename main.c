@@ -6,3 +6,4 @@ int main() {
     printf("i have learned git push!\n");
     return 0;
 }
+//this is file is connected to git hub via SSH

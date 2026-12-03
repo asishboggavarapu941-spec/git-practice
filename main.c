@@ -8,5 +8,6 @@ int main() {
     printf("Subtraction: %d\n", a - b);
     printf("Multiplication: %d\n", a * b);
     printf("division: %d\n",a/b);
+    printf("Learning git cherry pick!\n");
     return 0;
 }

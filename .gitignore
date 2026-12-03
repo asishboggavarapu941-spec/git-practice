@@ -1,0 +1,11 @@
+# Ignore compiled C executables
+main
+
+# Ignore object files
+*.o
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp

@@ -1,8 +1,8 @@
-#C Caluculator
+# C Caluculator
 
-A simple calculator devloped by C  lang
+A simple calculator devloped by C programm.
 
-##features
+## Features
 
 -Addition
 -Subtraction
@@ -30,10 +30,10 @@ Run the program
 
 ## technologies
 
--C
--GCC
--Git
--Github
+- C
+- GCC
+- Git
+- Github
 
 ## Author
  Asish Boggavarapu

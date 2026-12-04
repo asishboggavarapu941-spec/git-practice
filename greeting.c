@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
 
-    printf("Hello form my feature branch!\n");
+    printf("Hello, Github!\n");
 
     return 0;
 }

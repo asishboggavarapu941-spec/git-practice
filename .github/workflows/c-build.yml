@@ -20,5 +20,11 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y build-essential
 
-      - name: Compile C program
+      - name: Compile main program
         run: gcc -Wall -Wextra -std=c11 main.c -o calculator
+
+      - name: Compile tests
+        run: gcc -Wall -Wextra -std=c11 calculator.c test_calculator.c -o test_calculator
+
+      - name: Run tests
+        run: ./test_calculator

@@ -28,7 +28,7 @@ Complete the Program
 Run the program
     ./calculator
 
-## technologies
+## Technologies
 
 - C
 - GCC
